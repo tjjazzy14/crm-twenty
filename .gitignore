@@ -4,3 +4,53 @@ composer.phar
 # Commit your application's lock file https://getcomposer.org/doc/01-basic-usage.md#commit-your-composer-lock-file-to-version-control
 # You may choose to ignore a library lock file http://getcomposer.org/doc/02-libraries.md#lock-file
 # composer.lock
+**/**/.env
+.DS_Store
+/.idea
+**/**/node_modules/
+.cache
+
+# yarn is the recommended package manager across the project
+**/**/.package-lock.json
+
+.nx/installation
+.nx/cache
+.nx/workspace-data
+
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+.vercel
+.swc
+
+**/**/logs/**
+
+coverage
+dist
+storybook-static
+*.tsbuildinfo
+.eslintcache
+.nyc_output
+test-results/
+dump.rdb
+.tinyb
+
+.notes
+/data/
+/.devenv/
+/.direnv/
+/.pre-commit-config.yaml
+/.envrc
+/devenv.nix
+/flake.lock
+/flake.nix
+
+.crowdin.yml
+.react-email/
+
+mcp.json
+/.junie/
